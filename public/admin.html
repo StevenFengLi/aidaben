@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱搭 - 品牌管理后台</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📈 爱搭品牌管理后台</h1>
+            <p class="subtitle">数据驾驶舱</p>
+        </header>
+
+        <div class="main-content">
+            <!-- 核心指标 -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>总客户数</h3>
+                    <p class="stat-value" id="totalCustomers">-</p>
+                </div>
+                <div class="stat-card">
+                    <h3>生成方案数</h3>
+                    <p class="stat-value" id="totalOutfits">-</p>
+                </div>
+                <div class="stat-card">
+                    <h3>转化率</h3>
+                    <p class="stat-value" id="conversionRate">-</p>
+                </div>
+                <div class="stat-card">
+                    <h3>平均客单价</h3>
+                    <p class="stat-value" id="avgOrderValue">-</p>
+                </div>
+            </section>
+
+            <!-- 场景分布 -->
+            <section class="card">
+                <h2>🎯 热门场景分布</h2>
+                <div id="sceneChart" class="chart-container"></div>
+            </section>
+
+            <!-- 风格偏好 -->
+            <section class="card">
+                <h2>🎨 风格偏好统计</h2>
+                <div id="styleChart" class="chart-container"></div>
+            </section>
+
+            <!-- 客户管理 -->
+            <section class="card">
+                <h2>➕ 添加新客户</h2>
+                <form id="addCustomerForm" class="form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>姓名：</label>
+                            <input type="text" id="customerName" required>
+                        </div>
+                        <div class="form-group">
+                            <label>年龄：</label>
+                            <input type="number" id="customerAge" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>手机号：</label>
+                            <input type="tel" id="customerPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label>风格偏好：</label>
+                            <select id="stylePreference">
+                                <option value="极简">极简</option>
+                                <option value="通勤">通勤</option>
+                                <option value="休闲">休闲</option>
+                                <option value="运动">运动</option>
+                                <option value="轻奢">轻奢</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">添加客户</button>
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

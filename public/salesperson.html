@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱搭 - 导购端</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 爱搭 AI 穿搭助手</h1>
+            <p class="subtitle">导购工作台</p>
+        </header>
+
+        <div class="main-content">
+            <!-- 客户列表 -->
+            <section class="card">
+                <h2>👥 我的客户</h2>
+                <div class="customer-list" id="customerList">
+                    <p class="loading">加载中...</p>
+                </div>
+            </section>
+
+            <!-- 客户画像 -->
+            <section class="card" id="customerProfile" style="display: none;">
+                <h2>📊 客户画像</h2>
+                <div id="profileContent"></div>
+            </section>
+
+            <!-- 穿搭方案生成 -->
+            <section class="card" id="outfitGenerator" style="display: none;">
+                <h2>✨ 生成穿搭方案</h2>
+                <div class="form-group">
+                    <label>选择场景：</label>
+                    <select id="sceneSelect">
+                        <option value="">智能推荐</option>
+                        <option value="职场">职场</option>
+                        <option value="约会">约会</option>
+                        <option value="旅行">旅行</option>
+                        <option value="日常">日常</option>
+                        <option value="运动">运动</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" onclick="generateOutfits()">🎯 生成方案（10秒）</button>
+            </section>
+
+            <!-- 穿搭方案展示 -->
+            <section class="card" id="outfitResults" style="display: none;">
+                <h2>💎 推荐方案</h2>
+                <div id="outfitList" class="outfit-grid"></div>
+            </section>
+        </div>
+    </div>
+
+    <script src="salesperson.js"></script>
+</body>
+</html>

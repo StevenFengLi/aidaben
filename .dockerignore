@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.npm-cache
+dist
+.vscode
+.git
+.gitignore
+README.md
+快速开始.md
+build.js
+*.md
